@@ -1,4 +1,4 @@
-# amesh
+# effective
 
 Chrome-Hatena-Blog-Post
 =======================
