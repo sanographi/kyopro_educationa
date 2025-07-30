@@ -1,4 +1,4 @@
-# effective
+# DiSpeak
 
 Chrome-Hatena-Blog-Post
 =======================
