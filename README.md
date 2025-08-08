@@ -1,4 +1,4 @@
-# MoveNet
+# relay-configurator
 
 Chrome-Hatena-Blog-Post
 =======================
